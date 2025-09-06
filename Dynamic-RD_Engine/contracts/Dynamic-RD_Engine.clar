@@ -301,7 +301,6 @@
     (ok distribution-id)
   )
 )
-
 ;; Claim individual royalty payment
 (define-public (claim-royalty (collection-id uint) (recipient-id uint))
   (let 

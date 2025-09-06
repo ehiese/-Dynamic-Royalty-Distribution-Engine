@@ -33,7 +33,6 @@
     total-earned: uint
   }
 )
-
 ;; Collection metadata and royalty settings
 (define-map collections
   { collection-id: uint }

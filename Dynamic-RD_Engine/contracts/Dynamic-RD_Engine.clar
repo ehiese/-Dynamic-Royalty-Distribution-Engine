@@ -391,7 +391,6 @@
 (define-read-only (get-recipient-count (collection-id uint))
   (default-to { count: u0 } (map-get? collection-recipient-count { collection-id: collection-id }))
 )
-
 ;; Calculate projected earnings for a recipient
 (define-read-only (calculate-projected-earnings 
   (collection-id uint) 

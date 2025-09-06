@@ -58,7 +58,6 @@
     bonus-percentage: uint
   }
 )
-
 ;; Revenue pools for each collection
 (define-map revenue-pools
   { collection-id: uint }

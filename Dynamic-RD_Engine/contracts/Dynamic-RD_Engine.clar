@@ -183,7 +183,6 @@
     (ok recipient-id)
   )
 )
-
 ;; Set performance tiers for dynamic royalty calculation
 (define-public (set-performance-tier
   (tier uint)

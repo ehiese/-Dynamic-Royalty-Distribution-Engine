@@ -78,7 +78,6 @@
     average-payout: uint
   }
 )
-
 ;; Track recipient count per collection
 (define-map collection-recipient-count
   { collection-id: uint }

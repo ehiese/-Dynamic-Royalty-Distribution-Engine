@@ -145,7 +145,6 @@
     (ok collection-id)
   )
 )
-
 ;; Add a royalty recipient to a collection
 (define-public (add-recipient 
   (collection-id uint)

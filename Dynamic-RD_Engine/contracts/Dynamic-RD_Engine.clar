@@ -240,7 +240,6 @@
     (ok true)
   )
 )
-
 ;; Calculate dynamic royalty rate based on performance
 (define-private (calculate-dynamic-rate (collection-id uint) (base-rate uint))
   (let 

@@ -209,7 +209,6 @@
 )
 
 ;; Revenue and distribution functions
-
 ;; Deposit revenue to a collection's pool
 (define-public (deposit-revenue (collection-id uint) (amount uint))
   (let 

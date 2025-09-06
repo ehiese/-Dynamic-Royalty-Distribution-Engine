@@ -337,7 +337,6 @@
     )
   )
 )
-
 ;; Batch claim for multiple recipients (gas efficient)
 (define-public (batch-claim-royalties (collection-id uint) (recipient-ids (list 10 uint)))
   (let 
